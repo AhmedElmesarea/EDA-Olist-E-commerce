@@ -1,0 +1,77 @@
+Hello everyone! 👋
+
+I'm excited to share a comprehensive analysis I conducted on Olist's E-Commerce dataset. This project aimed to uncover the key drivers of performance, from revenue streams to customer satisfaction. Let's dive into the insights!
+
+1️⃣ Overview – Performance Snapshot 📊
+💰 Total Net Revenue: 15.87M
+
+📦 Total Orders (Non-Canceled): 98.8K
+
+🏷 Top Product Category by Revenue: Health & Beauty (14.5M)
+
+🏢 Top State by Revenue: São Paulo - SP (5.94M)
+
+👥 Total Customer Base: 99.4K
+
+2️⃣ Orders Analysis 📦
+✅ Successful Delivery Rate: An impressive 96.5% of all orders were successfully delivered.
+
+📈 Order Growth:
+
+2016: 46,586 orders (Launch Phase)
+
+2017: ~6.5M in revenue
+
+2018: 11.81M in revenue, demonstrating massive growth.
+
+⭐⭐⭐⭐⭐ Delivery Service Rating: 93% of delivery reviews were positive, highlighting excellent logistics performance.
+
+3️⃣ Products & Revenue 🛍️
+🏆 Top Product Category: Health & Beauty was the undisputed leader.
+
+🥈 Runner-Up Category: Watches & Gifts.
+
+💰 Dominant Payment Method: Credit Card, used in 75% of all transactions.
+
+4️⃣ Sellers & Revenue 🏢
+📍 Seller Hub: The state of São Paulo is the core of the seller network, hosting 1,769 out of 3,056 total sellers.
+
+🗺️ Geographic Concentration: Seller activity is heavily concentrated in the southeastern states.
+
+5️⃣ Customers & Geography 👥
+🗺️ Top Customer Cities:
+
+São Paulo: 15.54K customers
+
+Rio de Janeiro: 6.88K customers
+
+🗺️ Top Customer States:
+
+SP: 40K customers
+
+RJ: 12K customers
+
+6️⃣ Payments & Vouchers 💳
+💳 Most Used Payment Method: Credit Card (75%)
+
+📉 Second Most Common: Boleto (19.5%)
+
+7️⃣ Reviews & Delivery ⭐
+🚚 Delivery Service Rating: 93% positive reviews.
+
+📊 General Satisfaction Indicator: The high positive rating reflects efficient and reliable operational logistics.
+
+🔹 Methodological Notes:
+Canceled orders were excluded to ensure accurate measurement of revenue and operational performance.
+
+The analysis covers all fundamental aspects: revenue, orders, products, customers, sellers, payments, and reviews.
+
+The dashboard design focuses on revenue in the main view, with other pages dedicated to volumes and distributions.
+
+📌 Conclusion:
+The data paints a picture of a highly successful platform achieving explosive growth while maintaining high levels of customer satisfaction and operational efficiency.
+
+What strategies would you recommend to sustain this incredible growth trajectory? I'd love to hear your thoughts in the comments below! 👇
+
+#DataAnalysis #Ecommerce #PowerBI #BusinessIntelligence #DataDriven #Olist #DataAnalytics #EcommerceAnalytics
+
